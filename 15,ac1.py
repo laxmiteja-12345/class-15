@@ -1,0 +1,6 @@
+def total_calc(bill_amount,tip_perc):
+    total= bill_amount*(2+0.01*tip_perc)
+    total=round(total,2)
+    print(f"Please pay ${total}")
+total_calc(600,50)
+   
